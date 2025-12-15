@@ -1,0 +1,14 @@
+.back{
+ 
+    position:relative;
+    top:200px;
+    width:74rem;
+    height:80rem;
+}
+.liii{
+    display: flex;
+    flex-wrap: wrap;
+    gap:4rem;
+    margin:2rem;
+    
+}

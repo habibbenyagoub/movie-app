@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;700&display=swap');
+
+.ea-navbar {
+  background: linear-gradient(180deg, #0a0a0a 0%, #121212 100%);
+  height: 70px;;
+  box-shadow: 0 2px 10px #ebd08e;
+  padding: 0.6rem 1rem;
+  font-family: 'Montserrat', sans-serif;
+  display:flex;
+  align-items: center;
+  border-bottom: 2px solid rgb(226, 223, 223)!important;
+
+}
+
+.ea-brand {
+    text-decoration: none !important;
+    color: #e50914 !important ;
+    font-family: 'Bebas Neue', sans-serif !important;
+    font-size: 3rem!important ;
+    letter-spacing: 1px!important ;
+    transition: 0.3s !important ;
+    text-shadow: 1px 1px 80px #e50914;
+    position:relative;
+    left:1rem;
+}
+
+.ea-brand:hover{
+    text-shadow: 1px 1px 40px #d72828a2;
+    transform: scale(1.1);
+    margin-left:10px;
+}
+
+
+.ea-toggle {
+  /* filter: brightness(0) invert(1); */
+}
+
+/* NAV LINKS */
+.ea-nav .nav-link,
+.ea-nav .dropdown-toggle {
+  color: #fffef8 !important;
+  position:relative;
+  left:4rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  padding: 0.6rem 1rem;
+  text-transform: uppercase;
+  transition: 0.25s ease;
+}
+
+.ea-nav .nav-link:hover,
+.ea-nav .dropdown-toggle:hover {
+  color: #f50746  !important;
+  text-shadow: 0 0 10px #e68585;
+  transform: translateY(-2px);
+  margin:1px;
+}
+
+/* DROPDOWN MENU */
+.ea-dropdown .dropdown-menu {
+  background: #111;
+  border: 1px solid #222;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.ea-dropdown .dropdown-item {
+  color: hsl(0, 78%, 48%) !important;
+  transition: 0.2s ease;
+}
+
+.ea-dropdown .dropdown-item:hover {
+  background: #ff0033;
+  color: white;
+}
+
+/* SEARCH BAR */
+.ea-search-input {
+  background: #868282 !important;
+  border: 0px solid #333 !important;
+  width:20rem !important;
+  height: 2rem !important;
+  color: white;
+}
+
+.ea-search-input:focus {
+  border-color: #ff0033;
+  box-shadow: 0 0 8px  #ffd97a ;
+}
+
+.ea-search-btn {
+  background:#ff5e00  !important ;
+  border: none !important;
+  color: rgb(0, 0, 0) !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 1000;
+  padding: 0 1.1rem;
+  transition: 0.2s ease;
+  border-bottom-left-radius: 0px !important ;
+  border-top-left-radius: 0px !important;
+  height:2em;
+  gap:0px;
+  position:relative;
+  right:2em;
+}
+
+.ea-search-btn:hover {
+  background: #d60029;
+  box-shadow: 50px 1px 200px #ef1062 ;
+}
